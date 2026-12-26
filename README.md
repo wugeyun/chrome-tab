@@ -19,7 +19,7 @@ Chrome 原生「添加快捷方式」需要手动填写名称和网址，且无�
 
 ### Edge 应用商店（推荐）
 
-在 [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/%E6%AD%A6%E5%93%A5%E6%96%B0%E6%A0%87%E7%AD%BE%E9%A1%B5/beoomipjlkihfgbjdfmikmpiooipdkmk) 一键安装「武哥标签页」。
+在 [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/beoomipjlkihfgbjdfmikmpiooipdkmk) 一键安装「武哥标签页」。
 
 ### 开发者模式（Chrome / Edge）
 
