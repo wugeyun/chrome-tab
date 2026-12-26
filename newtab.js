@@ -2,7 +2,6 @@ import {
   addCard,
   addSearchHistory,
   faviconUrl,
-  fetchBingSuggestions,
   filterSearchHistory,
   getCards,
   hostnameOf,
@@ -47,7 +46,7 @@ let editingId = null;
 let dragId = null;
 /** Suppress click after long-press / drag reorder */
 let suppressClick = false;
-/** @typedef {{ text: string, source: "history" | "bing" }} SuggestItem */
+/** @typedef {{ text: string, source: "history" }} SuggestItem */
 
 /** @type {SuggestItem[]} */
 let suggestItems = [];
@@ -56,8 +55,6 @@ let activeSuggestIndex = -1;
 let suggestHideTimer = null;
 /** @type {ReturnType<typeof setTimeout> | null} */
 let suggestDebounceTimer = null;
-/** @type {AbortController | null} */
-let suggestAbort = null;
 /** @type {number} */
 let suggestRequestId = 0;
 let bookmarkMode = false;
@@ -109,8 +106,6 @@ function hideSuggest() {
     clearTimeout(suggestDebounceTimer);
     suggestDebounceTimer = null;
   }
-  suggestAbort?.abort();
-  suggestAbort = null;
   searchSuggest.hidden = true;
   searchSuggest.innerHTML = "";
   suggestItems = [];
@@ -179,10 +174,9 @@ function renderSuggest(items) {
 
 /**
  * @param {string[]} history
- * @param {string[]} remote
  * @returns {SuggestItem[]}
  */
-function mergeSuggest(history, remote) {
+function mergeSuggest(history) {
   /** @type {SuggestItem[]} */
   const merged = [];
   const seen = new Set();
@@ -193,14 +187,6 @@ function mergeSuggest(history, remote) {
     seen.add(key);
     merged.push({ text, source: "history" });
     if (merged.length >= SUGGEST_LIMIT) return merged;
-  }
-
-  for (const text of remote) {
-    const key = text.toLowerCase();
-    if (seen.has(key)) continue;
-    seen.add(key);
-    merged.push({ text, source: "bing" });
-    if (merged.length >= SUGGEST_LIMIT) break;
   }
 
   return merged;
@@ -224,22 +210,7 @@ async function refreshSuggest() {
     return;
   }
 
-  const historyItems = mergeSuggest(history, []);
-  renderSuggest(historyItems);
-
-  suggestAbort?.abort();
-  const controller = new AbortController();
-  suggestAbort = controller;
-
-  try {
-    const remote = await fetchBingSuggestions(q, controller.signal);
-    if (requestId !== suggestRequestId || bookmarkMode || document.activeElement !== searchInput) {
-      return;
-    }
-    renderSuggest(mergeSuggest(history, remote));
-  } catch (error) {
-    if (error instanceof DOMException && error.name === "AbortError") return;
-  }
+  renderSuggest(mergeSuggest(history));
 }
 
 function scheduleSuggestRefresh() {
