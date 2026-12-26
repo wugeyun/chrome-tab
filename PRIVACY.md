@@ -1,8 +1,8 @@
-# 隐私政策 · 武哥新标签页
+# 隐私政策 · 武哥标签页
 
 最后更新：2026-12-26
 
-「武哥新标签页」是一款浏览器扩展，适用于 Microsoft Edge 和 Google Chrome，用于替换并自定义浏览器新标签页，展示你固定的网页卡片。当前发布版本为 1.10.6。
+「武哥标签页」是一款浏览器扩展，适用于 Microsoft Edge 和 Google Chrome，用于替换并自定义浏览器新标签页，展示你固定的网页卡片。当前发布版本为 1.10.6。
 
 The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data), including the Limited Use requirements.
 
@@ -47,7 +47,7 @@ The use of information received from Google APIs will adhere to the [Chrome Web 
 
 ## 数据使用限制
 
-我们仅将上述数据用于提供「武哥新标签页」这一单一用途，不会出售用户数据，也不会将其用于广告、信用评估或与该用途无关的目的。除提供云同步所必需的加密传输外，我们不会把用户数据转给第三方。
+我们仅将上述数据用于提供「武哥标签页」这一单一用途，不会出售用户数据，也不会将其用于广告、信用评估或与该用途无关的目的。除提供云同步所必需的加密传输外，我们不会把用户数据转给第三方。
 
 ## 联系方式
 

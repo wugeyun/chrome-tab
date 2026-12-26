@@ -1,4 +1,4 @@
-# 武哥新标签页 · 同步 Worker
+# 武哥标签页 · 同步 Worker
 
 匿名密文同步服务，部署到 Cloudflare Workers + KV，对外域名：`https://tab.wuge.xyz`。
 

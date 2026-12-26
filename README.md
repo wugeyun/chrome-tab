@@ -1,6 +1,6 @@
-# 武哥新标签页
+# 武哥标签页
 
-![武哥新标签页示例](./demo.png)
+![武哥标签页示例](./demo.png)
 
 Chrome 原生「添加快捷方式」需要手动填写名称和网址，且无法直接把当前打开的页面一键固定。本扩展替换新标签页，支持：
 
@@ -19,7 +19,7 @@ Chrome 原生「添加快捷方式」需要手动填写名称和网址，且无�
 
 ### Edge 应用商店（推荐）
 
-在 [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/%E6%AD%A6%E5%93%A5%E6%96%B0%E6%A0%87%E7%AD%BE%E9%A1%B5/beoomipjlkihfgbjdfmikmpiooipdkmk) 一键安装「武哥新标签页」。
+在 [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/%E6%AD%A6%E5%93%A5%E6%96%B0%E6%A0%87%E7%AD%BE%E9%A1%B5/beoomipjlkihfgbjdfmikmpiooipdkmk) 一键安装「武哥标签页」。
 
 ### 开发者模式（Chrome / Edge）
 
@@ -27,7 +27,7 @@ Chrome 原生「添加快捷方式」需要手动填写名称和网址，且无�
 2. 右上角打开「开发者模式」
 3. 点击「加载已解压的扩展程序」
 4. 选择本仓库目录（克隆后的 `chrome-tab` 文件夹）
-5. 安装后新标签页会显示「武哥新标签页」
+5. 安装后新标签页会显示「武哥标签页」
 6. （建议）在扩展详情里打开「在工具栏中固定」，方便一键添加
 
 ## 开源协议

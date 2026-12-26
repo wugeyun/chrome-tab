@@ -1,5 +1,5 @@
 /**
- * Anonymous sync API for 武哥新标签页.
+ * Anonymous sync API for 武哥标签页.
  * Stores only opaque ciphertext; clients hold the encryption key in the sync code.
  * Rotated codes are revoked: ciphertext removed, slot marked revoked (no recreate).
  */
@@ -271,7 +271,7 @@ function privacyResponse() {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>隐私政策 · 武哥新标签页</title>
+    <title>隐私政策 · 武哥标签页</title>
     <style>
       body { margin: 0; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2328; background: #f6f8fa; }
       main { max-width: 760px; margin: 40px auto; padding: 32px; background: #fff; border-radius: 16px; }
@@ -282,9 +282,9 @@ function privacyResponse() {
   </head>
   <body>
     <main>
-      <h1>隐私政策 · 武哥新标签页</h1>
+      <h1>隐私政策 · 武哥标签页</h1>
       <p>最后更新：2026-12-26</p>
-      <p>「武哥新标签页」是一款浏览器扩展，适用于 Microsoft Edge 和 Google Chrome，用于替换并自定义浏览器新标签页，展示你固定的网页卡片。当前发布版本为 1.10.6。</p>
+      <p>「武哥标签页」是一款浏览器扩展，适用于 Microsoft Edge 和 Google Chrome，用于替换并自定义浏览器新标签页，展示你固定的网页卡片。当前发布版本为 1.10.6。</p>
       <p>The use of information received from Google APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
       <h2>我们处理哪些数据</h2>
       <p>默认情况下，本扩展不会把你的浏览记录或个人信息上传到我们的服务器。下列数据默认只保存在你本机浏览器的扩展存储中：</p>
@@ -318,7 +318,7 @@ function privacyResponse() {
       <h2>分享链接</h2>
       <p>可选的导入/导出功能会把卡片数据编码进 URL 的 hash 片段（形如 <code>#wuge=...</code>）。该数据仅存在于你复制或打开的链接中，不会上传到 GitHub 或其他第三方服务。打开本扩展 GitHub 仓库中的分享链接时，扩展只读取该链接里的卡片数据，并把导入带到选项页。</p>
       <h2>数据使用限制</h2>
-      <p>我们仅将上述数据用于提供「武哥新标签页」这一单一用途，不会出售用户数据，也不会将其用于广告、信用评估或与该用途无关的目的。除提供云同步所必需的加密传输外，我们不会把用户数据转给第三方。</p>
+      <p>我们仅将上述数据用于提供「武哥标签页」这一单一用途，不会出售用户数据，也不会将其用于广告、信用评估或与该用途无关的目的。除提供云同步所必需的加密传输外，我们不会把用户数据转给第三方。</p>
       <h2>联系方式</h2>
       <p>如有隐私相关问题，请发送邮件至：<a href="mailto:hswddan@gmail.com">hswddan@gmail.com</a></p>
       <p>本扩展以 MIT 协议开源：<a href="https://github.com/wugeyun/chrome-tab">https://github.com/wugeyun/chrome-tab</a></p>
